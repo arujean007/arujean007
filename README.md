@@ -1,4 +1,8 @@
-
+<div align="center">
+  <img src="./cyberpunk-banner.png"
+       width="100%"
+       alt="ARUJEAN007 Cyberpunk Banner"/>
+</div>
 <div align="center">
 
 # ⚡ WELCOME TO MY DIGITAL WORLD ⚡
